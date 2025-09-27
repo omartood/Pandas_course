@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "age": 18,
+        "income": 1200,
+        "hours_worked": 20,
+        "score": 55
+    },
+    {
+        "id": 2,
+        "age": 22,
+        "income": 1500,
+        "hours_worked": 25,
+        "score": 65
+    },
+    {
+        "id": 3,
+        "age": 25,
+        "income": 2000,
+        "hours_worked": 30,
+        "score": 70
+    },
+    {
+        "id": 4,
+        "age": 30,
+        "income": 3000,
+        "hours_worked": 40,
+        "score": 80
+    },
+    {
+        "id": 5,
+        "age": 40,
+        "income": 5000,
+        "hours_worked": 50,
+        "score": 95
+    }
+]
